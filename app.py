@@ -163,7 +163,7 @@ if uploaded_file:
 st.header("Feature Weights")
 fig, ax = plt.subplots()
 weights = pd.Series(model.coef_, index=features).abs().sort_values(ascending=False).head(15)
-weights.plot(kind='bar', ax=ax, color='teal')
+weights.plot(kind='barh', ax=ax, color='darkred')
 ax.set_xlabel('Features')
 plt.xticks(rotation=45, ha='right')
 st.pyplot(fig)
